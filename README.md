@@ -148,5 +148,3 @@ make menuconfig
 ```
 
 **¡Felicidades! Has creado y ejecutado tu primer Linux embebido.** 🎉
-
-¿Quieres que te explique cómo añadir algún programa específico o personalizar algo más?
