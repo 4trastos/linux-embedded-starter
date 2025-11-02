@@ -77,6 +77,7 @@ ls output/images/
 ```
 
 ## **Paso 6: Ejecutar en QEMU**
+- Crea el script 'runqemu.sh'
 
 ```bash
 # Ejecutar la imagen en QEMU
